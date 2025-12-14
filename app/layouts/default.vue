@@ -185,17 +185,6 @@
                 &copy; {{ new Date().getFullYear() }} LQS. All rights reserved.
               </p>
             </div>
-            <div class="order-1 md:order-2 flex space-x-4 text-slate-600">
-              <nuxt-link
-                to="/about"
-                class="hover:text-slate-900 transition font-medium"
-                >About</nuxt-link
-              >
-              <a href="#" class="hover:text-slate-900 transition"
-                >Privacy Policy</a
-              >
-              <a href="#" class="hover:text-slate-900 transition">Terms</a>
-            </div>
           </div>
         </div>
       </div>

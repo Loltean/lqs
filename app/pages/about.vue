@@ -157,9 +157,7 @@
           >
             <div
               class="w-40 h-40 bg-gray-200 rounded-full mb-4 border-4 border-teal-500 overflow-hidden flex items-center justify-center text-gray-500 font-medium text-sm"
-            >
-              [Upload Founder Image Here]
-            </div>
+            ></div>
 
             <p class="text-2xl font-extrabold text-slate-900">Laur</p>
             <p class="text-lg text-teal-600 font-semibold mb-6">

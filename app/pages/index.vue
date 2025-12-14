@@ -43,16 +43,21 @@ useHead({
         </p>
 
         <div class="flex flex-col sm:flex-row justify-center gap-4">
-          <button
-            class="px-8 py-4 bg-teal-600 hover:bg-teal-700 text-white text-lg font-semibold rounded-lg shadow-lg hover:shadow-teal-500/30 transition-all"
-          >
-            View Our Services
-          </button>
-          <button
-            class="px-8 py-4 bg-white text-slate-700 border border-slate-200 hover:border-slate-300 hover:bg-slate-50 text-lg font-semibold rounded-lg transition-all"
-          >
-            Learn More
-          </button>
+          <nuxt-link to="/services">
+            <button
+              class="px-8 py-4 bg-teal-600 hover:bg-teal-700 text-white text-lg font-semibold rounded-lg shadow-lg hover:shadow-teal-500/30 transition-all"
+            >
+              View Our Services
+            </button>
+          </nuxt-link>
+
+          <nuxt-link to="/about">
+            <button
+              class="px-8 py-4 bg-white text-slate-700 border border-slate-200 hover:border-slate-300 hover:bg-slate-50 text-lg font-semibold rounded-lg transition-all"
+            >
+              Learn More
+            </button>
+          </nuxt-link>
         </div>
       </div>
     </section>
